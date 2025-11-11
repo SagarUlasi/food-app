@@ -2,3 +2,5 @@
 config.js
 
 *.txt*
+
+temp/
